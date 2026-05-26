@@ -20,8 +20,8 @@ function resolucion(ancho, alto){
         return "La resolución es FHD";
     }else if(ancho == 1280 && alto == 720){
         return "La resolución es HD";
-    }else if(ancho > 1280 && alto < 720){
-        return "La resolución es personalizada";
+    }else {
+        return "la resolución no es valida, segun los datos entregados";
     }
 }
 
